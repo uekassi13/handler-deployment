@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package>
-    <DisplayName>Application Principale Handler</DisplayName>
+    <DisplayName>Handler</DisplayName>
     <Description>Le composant principal de l'application.</Description>
     <Version>1.0.0</Version> 
     <ReleaseDate>2025-11-07</ReleaseDate>
     <Name>com.mergeagency.handler.core</Name>
+
+    <Script>installscript.qs</Script>
+
+    
     <ForcedInstallation>true</ForcedInstallation>
     <Default>true</Default>
 </Package>
