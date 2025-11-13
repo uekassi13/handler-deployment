@@ -3,10 +3,13 @@
 
 function Component()
 {
+    // Définition du comportement de nettoyage DANS la classe Component elle-même.
+    // Cela corrige l'erreur "Cannot read property 'prototype' of undefined".
+    
     // Fonction appelée après l'installation/mise à jour, une fois que les fichiers sont copiés
-    installer.Component.prototype.cleanup = function()
+    this.cleanup = function() 
     {
-        // 1. Récupère le répertoire d'installation de l'application (ex: C:/Users/Moi/MonApp)
+        // 1. Récupère le répertoire d'installation de l'application
         var targetDir = installer.targetDir;
         
         // 2. Définit le nom complet du fichier drapeau
@@ -15,10 +18,12 @@ function Component()
         // 3. Crée le fichier sur le disque
         var file = new TextFile(fileName);
         
-        // Optionnel : On peut écrire la version ou une information de statut
+        // Écrit l'information de version pour le debug
         file.write("update_applied_v" + installer.version); 
         file.close();
         
         console.log("Fichier drapeau de mise à jour créé dans : " + fileName);
     };
+    
+    // Vous pouvez aussi utiliser this.installationFinished pour des actions après l'installation complète
 }

@@ -3,10 +3,10 @@
     <Packages>
         <Package>
             <Name>com.mergeagency.handler.core</Name>
-            <Version>1.1.0</Version>
-            <DownloadableArchives>handler_data_v1.1.0.zip</DownloadableArchives> 
-            <SHA1>400644B01CA36570290CA1FBE94939E26D63943B</SHA1> 
-            <FileSize>63013675</FileSize>
+            <Version>1.2.0</Version>
+            <DownloadableArchives>handler_data_v1.2.0.zip</DownloadableArchives> 
+            <SHA1>B9E7D0371D0989F304D7415AD9AE9CB122AAA0AC</SHA1> 
+            <FileSize>137350886</FileSize>
         </Package>
     </Packages>
 </Repository>
