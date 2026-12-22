@@ -10,10 +10,10 @@
   <ReleaseDate>2026-12-22</ReleaseDate>
   <Script>installscript.qs</Script>
   <ForcedInstallation>true</ForcedInstallation>
-  <UpdateFile CompressedSize="37052810" OS="Any" UncompressedSize="163060204"/>
+  <UpdateFile CompressedSize="37050968" OS="Any" UncompressedSize="163060204"/>
   <DownloadableArchives>generic.7z,iconengines.7z,imageformats.7z,networkinformation.7z,platforms.7z,qml.7z,qmltooling.7z,sqldrivers.7z,styles.7z,tls.7z,translations.7z,content.7z</DownloadableArchives>
   <UserInterfaces>modepage.ui</UserInterfaces>
-  <SHA1>0ac95bd4e9c20614739a5fc3f709583150f7ba16</SHA1>
+  <SHA1>1a06e277fd54842445f715515120809bfd5bcca5</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>com.mergeagency.handler.server</Name>
@@ -23,12 +23,12 @@
   <ReleaseDate>2026-12-22</ReleaseDate>
   <Script>installscript.qs</Script>
   <Default>false</Default>
-  <UpdateFile CompressedSize="7192336" OS="Any" UncompressedSize="25766711"/>
+  <UpdateFile CompressedSize="7192333" OS="Any" UncompressedSize="25766711"/>
   <DownloadableArchives>sqldrivers.7z,tls.7z,content.7z</DownloadableArchives>
-  <SHA1>d74ebb77b709332f45eb07d2626da9e25b1efc9a</SHA1>
+  <SHA1>7010a52cc5fe5993b819a0a57f874819da14647f</SHA1>
  </PackageUpdate>
- <SHA1>f4570d47bf0102df0bef455f1f2ad2b4434d95d0</SHA1>
- <MetadataName>2026-12-22-1055_meta.7z</MetadataName>
+ <SHA1>041afe16850e0575108b14a38c837e04dc3445bc</SHA1>
+ <MetadataName>2026-12-22-1125_meta.7z</MetadataName>
     <RepositoryUpdate>
         <Repository action="replace" oldUrl="https://raw.githubusercontent.com/uekassi13/handler-deployment/main/handler-repository/" newUrl="https://raw.githubusercontent.com/uekassi13/handler-deployment/main/handler-repository" displayname="Mises à jour Handler"/>
     </RepositoryUpdate>
