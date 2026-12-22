@@ -6,27 +6,27 @@
   <Name>com.mergeagency.handler.core</Name>
   <DisplayName>Handler (application)</DisplayName>
   <Description>L'application Handler pour ce poste.</Description>
-  <Version>1.7.1</Version>
-  <ReleaseDate>2026-12-22</ReleaseDate>
+  <Version>1.8.0</Version>
+  <ReleaseDate>2026-12-23</ReleaseDate>
   <Script>installscript.qs</Script>
   <ForcedInstallation>true</ForcedInstallation>
-  <UpdateFile CompressedSize="38235647" OS="Any" UncompressedSize="184735559"/>
+  <UpdateFile CompressedSize="38629273" OS="Any" UncompressedSize="190055494"/>
   <DownloadableArchives>generic.7z,iconengines.7z,imageformats.7z,networkinformation.7z,platforms.7z,qml.7z,qmltooling.7z,sqldrivers.7z,styles.7z,tls.7z,translations.7z,content.7z</DownloadableArchives>
   <UserInterfaces>modepage.ui</UserInterfaces>
-  <SHA1>fd54453e9532ba67678177ac5a2cbfc20cd3850f</SHA1>
+  <SHA1>b56c937549d548b05a8a8f439dcf4b1abb1ef9b9</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>com.mergeagency.handler.server</Name>
   <DisplayName>Handler Server</DisplayName>
   <Description>Le serveur qui garde les données de l'entreprise. Les postes Handler du réseau s'y connectent. Installé comme service Windows (droits administrateur requis).</Description>
-  <Version>1.7.1</Version>
-  <ReleaseDate>2026-12-22</ReleaseDate>
+  <Version>1.8.0</Version>
+  <ReleaseDate>2026-12-23</ReleaseDate>
   <Script>installscript.qs</Script>
   <Default>false</Default>
-  <UpdateFile CompressedSize="7126036" OS="Any" UncompressedSize="26070907"/>
+  <UpdateFile CompressedSize="7211785" OS="Any" UncompressedSize="26377147"/>
   <DownloadableArchives>sqldrivers.7z,tls.7z,content.7z</DownloadableArchives>
-  <SHA1>8096bfc62d04212dc8768bdde43f9701c1e020c2</SHA1>
+  <SHA1>93726b0ab9b4da93ba6cc158873c83124052d8cc</SHA1>
  </PackageUpdate>
- <SHA1>801f02604931fcbad819d4e45f40f871d964c0c7</SHA1>
- <MetadataName>2026-12-22-2221_meta.7z</MetadataName>
+ <SHA1>60b7d4ec4037748f739f22c5832dee56d00ffb6d</SHA1>
+ <MetadataName>2026-12-23-0008_meta.7z</MetadataName>
 </Updates>
