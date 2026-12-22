@@ -29,4 +29,7 @@
  </PackageUpdate>
  <SHA1>55997aee16a64f9d2f76e6afcf972105dca86bf8</SHA1>
  <MetadataName>2026-12-22-0637_meta.7z</MetadataName>
+    <RepositoryUpdate>
+        <Repository action="replace" oldUrl="https://raw.githubusercontent.com/uekassi13/handler-deployment/main/handler-repository/" newUrl="https://raw.githubusercontent.com/uekassi13/handler-deployment/main/handler-repository" displayname="Mises à jour Handler"/>
+    </RepositoryUpdate>
 </Updates>
