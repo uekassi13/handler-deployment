@@ -6,29 +6,29 @@
   <Name>com.mergeagency.handler.core</Name>
   <DisplayName>Handler (application)</DisplayName>
   <Description>L'application Handler pour ce poste.</Description>
-  <Version>1.5.0</Version>
+  <Version>1.6.0</Version>
   <ReleaseDate>2026-12-22</ReleaseDate>
   <Script>installscript.qs</Script>
   <ForcedInstallation>true</ForcedInstallation>
-  <UpdateFile CompressedSize="37050968" OS="Any" UncompressedSize="163060204"/>
+  <UpdateFile CompressedSize="37767028" OS="Any" UncompressedSize="173528528"/>
   <DownloadableArchives>generic.7z,iconengines.7z,imageformats.7z,networkinformation.7z,platforms.7z,qml.7z,qmltooling.7z,sqldrivers.7z,styles.7z,tls.7z,translations.7z,content.7z</DownloadableArchives>
   <UserInterfaces>modepage.ui</UserInterfaces>
-  <SHA1>1a06e277fd54842445f715515120809bfd5bcca5</SHA1>
+  <SHA1>1adc2c67139628d69e3af6fbd3e579cc92f93848</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>com.mergeagency.handler.server</Name>
   <DisplayName>Handler Server</DisplayName>
   <Description>Le serveur qui garde les données de l'entreprise. Les postes Handler du réseau s'y connectent. Installé comme service Windows (droits administrateur requis).</Description>
-  <Version>1.5.0</Version>
+  <Version>1.6.0</Version>
   <ReleaseDate>2026-12-22</ReleaseDate>
   <Script>installscript.qs</Script>
   <Default>false</Default>
-  <UpdateFile CompressedSize="7192333" OS="Any" UncompressedSize="25766711"/>
+  <UpdateFile CompressedSize="7235759" OS="Any" UncompressedSize="25952217"/>
   <DownloadableArchives>sqldrivers.7z,tls.7z,content.7z</DownloadableArchives>
-  <SHA1>7010a52cc5fe5993b819a0a57f874819da14647f</SHA1>
+  <SHA1>f8a387c11963cc833784b70624eb56841c18f018</SHA1>
  </PackageUpdate>
- <SHA1>041afe16850e0575108b14a38c837e04dc3445bc</SHA1>
- <MetadataName>2026-12-22-1125_meta.7z</MetadataName>
+ <SHA1>328cf5d1335e10d387ed1449367c70eee08b4ffb</SHA1>
+ <MetadataName>2026-12-22-1517_meta.7z</MetadataName>
     <RepositoryUpdate>
         <Repository action="replace" oldUrl="https://raw.githubusercontent.com/uekassi13/handler-deployment/main/handler-repository/" newUrl="https://raw.githubusercontent.com/uekassi13/handler-deployment/main/handler-repository" displayname="Mises à jour Handler"/>
     </RepositoryUpdate>
