@@ -6,27 +6,27 @@
   <Name>com.mergeagency.handler.core</Name>
   <DisplayName>Handler (application)</DisplayName>
   <Description>L'application Handler pour ce poste.</Description>
-  <Version>1.12.0</Version>
-  <ReleaseDate>2026-12-23</ReleaseDate>
+  <Version>1.13.0</Version>
+  <ReleaseDate>2026-12-24</ReleaseDate>
   <Script>installscript.qs</Script>
   <ForcedInstallation>true</ForcedInstallation>
-  <UpdateFile CompressedSize="40230692" OS="Any" UncompressedSize="211462767"/>
+  <UpdateFile CompressedSize="40755739" OS="Any" UncompressedSize="217771557"/>
   <DownloadableArchives>generic.7z,iconengines.7z,imageformats.7z,networkinformation.7z,platforms.7z,qml.7z,qmltooling.7z,sqldrivers.7z,styles.7z,tls.7z,translations.7z,content.7z</DownloadableArchives>
   <UserInterfaces>modepage.ui</UserInterfaces>
-  <SHA1>34b9e42a6a647b5d641c5f2825226fd90ec08439</SHA1>
+  <SHA1>6421bd1ff8ca1f38a727497ed4711586a4f81dba</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>com.mergeagency.handler.server</Name>
   <DisplayName>Handler Server</DisplayName>
   <Description>Le serveur qui garde les données de l'entreprise. Les postes Handler du réseau s'y connectent. Installé comme service Windows (droits administrateur requis).</Description>
-  <Version>1.12.0</Version>
-  <ReleaseDate>2026-12-23</ReleaseDate>
+  <Version>1.13.0</Version>
+  <ReleaseDate>2026-12-24</ReleaseDate>
   <Script>installscript.qs</Script>
   <Default>false</Default>
-  <UpdateFile CompressedSize="9538476" OS="Any" UncompressedSize="34184572"/>
+  <UpdateFile CompressedSize="9749958" OS="Any" UncompressedSize="34914097"/>
   <DownloadableArchives>sqldrivers.7z,tls.7z,content.7z</DownloadableArchives>
-  <SHA1>1a6304555819d76e8f07fb2854a1e6e138a18576</SHA1>
+  <SHA1>d5f97807c9b1c17f430c3a3bf8187ec7470a95af</SHA1>
  </PackageUpdate>
- <SHA1>6a8cbff148c5996dd357c086f13a4e7c38d633af</SHA1>
- <MetadataName>2026-12-23-2108_meta.7z</MetadataName>
+ <SHA1>158e099a7abb546a8334831612d98fabdfe056f6</SHA1>
+ <MetadataName>2026-12-24-0005_meta.7z</MetadataName>
 </Updates>
