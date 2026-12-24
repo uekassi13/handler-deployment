@@ -6,27 +6,27 @@
   <Name>com.mergeagency.handler.core</Name>
   <DisplayName>Handler (application)</DisplayName>
   <Description>L'application Handler pour ce poste.</Description>
-  <Version>1.13.0</Version>
+  <Version>1.14.0</Version>
   <ReleaseDate>2026-12-24</ReleaseDate>
   <Script>installscript.qs</Script>
   <ForcedInstallation>true</ForcedInstallation>
-  <UpdateFile CompressedSize="40755739" OS="Any" UncompressedSize="217771557"/>
+  <UpdateFile CompressedSize="41106759" OS="Any" UncompressedSize="222083835"/>
   <DownloadableArchives>generic.7z,iconengines.7z,imageformats.7z,networkinformation.7z,platforms.7z,qml.7z,qmltooling.7z,sqldrivers.7z,styles.7z,tls.7z,translations.7z,content.7z</DownloadableArchives>
   <UserInterfaces>modepage.ui</UserInterfaces>
-  <SHA1>6421bd1ff8ca1f38a727497ed4711586a4f81dba</SHA1>
+  <SHA1>f2abd949e7e89298ac87c885227e5953fe285f6f</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>com.mergeagency.handler.server</Name>
   <DisplayName>Handler Server</DisplayName>
   <Description>Le serveur qui garde les données de l'entreprise. Les postes Handler du réseau s'y connectent. Installé comme service Windows (droits administrateur requis).</Description>
-  <Version>1.13.0</Version>
+  <Version>1.14.0</Version>
   <ReleaseDate>2026-12-24</ReleaseDate>
   <Script>installscript.qs</Script>
   <Default>false</Default>
-  <UpdateFile CompressedSize="9749958" OS="Any" UncompressedSize="34914097"/>
+  <UpdateFile CompressedSize="9774644" OS="Any" UncompressedSize="35024232"/>
   <DownloadableArchives>sqldrivers.7z,tls.7z,content.7z</DownloadableArchives>
-  <SHA1>d5f97807c9b1c17f430c3a3bf8187ec7470a95af</SHA1>
+  <SHA1>ab403560676d423db72b1989a302f58c611174a8</SHA1>
  </PackageUpdate>
- <SHA1>158e099a7abb546a8334831612d98fabdfe056f6</SHA1>
- <MetadataName>2026-12-24-0005_meta.7z</MetadataName>
+ <SHA1>e28199c31006e2b8671474d8a682bdcc0a78b90c</SHA1>
+ <MetadataName>2026-12-24-1040_meta.7z</MetadataName>
 </Updates>
