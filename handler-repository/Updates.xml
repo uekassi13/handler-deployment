@@ -6,27 +6,27 @@
   <Name>com.mergeagency.handler.core</Name>
   <DisplayName>Handler (application)</DisplayName>
   <Description>L'application Handler pour ce poste.</Description>
-  <Version>1.15.0</Version>
+  <Version>1.15.1</Version>
   <ReleaseDate>2026-12-24</ReleaseDate>
   <Script>installscript.qs</Script>
   <ForcedInstallation>true</ForcedInstallation>
-  <UpdateFile CompressedSize="41516338" OS="Any" UncompressedSize="228453950"/>
-  <DownloadableArchives>generic.7z,iconengines.7z,imageformats.7z,networkinformation.7z,platforms.7z,qml.7z,qmltooling.7z,sqldrivers.7z,styles.7z,tls.7z,translations.7z,content.7z</DownloadableArchives>
+  <UpdateFile CompressedSize="38284131" OS="Any" UncompressedSize="139330370"/>
+  <DownloadableArchives>generic.7z,iconengines.7z,imageformats.7z,networkinformation.7z,platforms.7z,qml.7z,sqldrivers.7z,styles.7z,tls.7z,translations.7z,content.7z</DownloadableArchives>
   <UserInterfaces>modepage.ui</UserInterfaces>
-  <SHA1>bba17f96f55eb8f26f0b324d827d5f2d521d0a25</SHA1>
+  <SHA1>a1f66a97504691c1fc86bad301593e5ed0b6f85d</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>com.mergeagency.handler.server</Name>
   <DisplayName>Handler Server</DisplayName>
   <Description>Le serveur qui garde les données de l'entreprise. Les postes Handler du réseau s'y connectent. Installé comme service Windows (droits administrateur requis).</Description>
-  <Version>1.15.0</Version>
+  <Version>1.15.1</Version>
   <ReleaseDate>2026-12-24</ReleaseDate>
   <Script>installscript.qs</Script>
   <Default>false</Default>
-  <UpdateFile CompressedSize="9810721" OS="Any" UncompressedSize="35169506"/>
+  <UpdateFile CompressedSize="9736645" OS="Any" UncompressedSize="34452406"/>
   <DownloadableArchives>sqldrivers.7z,tls.7z,content.7z</DownloadableArchives>
-  <SHA1>4f08fa9d7fc7d0ff75b7fcd6db6bfba43c6f2396</SHA1>
+  <SHA1>07df7bc2a4708e0b720d30d08de679c00e7cd346</SHA1>
  </PackageUpdate>
- <SHA1>72a672895150b05abc0b68f0189f09b15489fa12</SHA1>
- <MetadataName>2026-12-24-1307_meta.7z</MetadataName>
+ <SHA1>b26f517a261a1afa85291142fc9cbfbac8171597</SHA1>
+ <MetadataName>2026-12-24-1654_meta.7z</MetadataName>
 </Updates>
