@@ -6,27 +6,27 @@
   <Name>com.mergeagency.handler.core</Name>
   <DisplayName>Handler (application)</DisplayName>
   <Description>L'application Handler pour ce poste.</Description>
-  <Version>1.21.0</Version>
-  <ReleaseDate>2026-12-25</ReleaseDate>
+  <Version>1.22.0</Version>
+  <ReleaseDate>2026-12-26</ReleaseDate>
   <Script>installscript.qs</Script>
   <ForcedInstallation>true</ForcedInstallation>
-  <UpdateFile CompressedSize="39574364" OS="Any" UncompressedSize="146177858"/>
+  <UpdateFile CompressedSize="39835905" OS="Any" UncompressedSize="147656514"/>
   <DownloadableArchives>generic.7z,iconengines.7z,imageformats.7z,networkinformation.7z,platforms.7z,qml.7z,sqldrivers.7z,styles.7z,tls.7z,translations.7z,content.7z</DownloadableArchives>
   <UserInterfaces>modepage.ui</UserInterfaces>
-  <SHA1>439735ebdf5c6e5ab5dbbfbf704adce2b9aed1ab</SHA1>
+  <SHA1>2b8cf6fc2c97424c8bb0e9e5317eafd7665d6d76</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>com.mergeagency.handler.server</Name>
   <DisplayName>Handler Server</DisplayName>
   <Description>Le serveur qui garde les données de l'entreprise. Les postes Handler du réseau s'y connectent. Installé comme service Windows (droits administrateur requis).</Description>
-  <Version>1.21.0</Version>
-  <ReleaseDate>2026-12-25</ReleaseDate>
+  <Version>1.22.0</Version>
+  <ReleaseDate>2026-12-26</ReleaseDate>
   <Script>installscript.qs</Script>
   <Default>false</Default>
-  <UpdateFile CompressedSize="9994492" OS="Any" UncompressedSize="35277750"/>
+  <UpdateFile CompressedSize="10021731" OS="Any" UncompressedSize="35389878"/>
   <DownloadableArchives>sqldrivers.7z,tls.7z,content.7z</DownloadableArchives>
-  <SHA1>ec21a4c23f5236e5c3c1302a640df81765ba155e</SHA1>
+  <SHA1>a1f89f9f22e0e8a00d43fbdb9b5d8966b9e9fa44</SHA1>
  </PackageUpdate>
- <SHA1>8b239a80df613cdf76ca0b26f269c1b0a51dfa70</SHA1>
- <MetadataName>2026-12-26-1401_meta.7z</MetadataName>
+ <SHA1>048cdeed0dc2f7ae5f5d170525bb9b85878e9496</SHA1>
+ <MetadataName>2026-12-26-1511_meta.7z</MetadataName>
 </Updates>
