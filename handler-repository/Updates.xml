@@ -6,27 +6,27 @@
   <Name>com.mergeagency.handler.core</Name>
   <DisplayName>Handler (application)</DisplayName>
   <Description>L'application Handler pour ce poste.</Description>
-  <Version>1.29.0</Version>
-  <ReleaseDate>2026-12-27</ReleaseDate>
+  <Version>1.30.0</Version>
+  <ReleaseDate>2026-12-28</ReleaseDate>
   <Script>installscript.qs</Script>
   <ForcedInstallation>true</ForcedInstallation>
-  <UpdateFile CompressedSize="40826800" OS="Any" UncompressedSize="152738307"/>
+  <UpdateFile CompressedSize="31289216" OS="Any" UncompressedSize="118823412"/>
   <DownloadableArchives>generic.7z,iconengines.7z,imageformats.7z,networkinformation.7z,platforms.7z,qml.7z,sqldrivers.7z,styles.7z,tls.7z,translations.7z,content.7z</DownloadableArchives>
   <UserInterfaces>modepage.ui</UserInterfaces>
-  <SHA1>ccefae06ab114b6918169cf06c3faada7d1c2976</SHA1>
+  <SHA1>c198721be6287f25fe14b52753470661dc3b9fb7</SHA1>
  </PackageUpdate>
  <PackageUpdate>
   <Name>com.mergeagency.handler.server</Name>
   <DisplayName>Handler Server</DisplayName>
   <Description>Le serveur qui garde les données de l'entreprise. Les postes Handler du réseau s'y connectent. Installé comme service Windows (droits administrateur requis).</Description>
-  <Version>1.29.0</Version>
-  <ReleaseDate>2026-12-27</ReleaseDate>
+  <Version>1.30.0</Version>
+  <ReleaseDate>2026-12-28</ReleaseDate>
   <Script>installscript.qs</Script>
   <Default>false</Default>
-  <UpdateFile CompressedSize="10267809" OS="Any" UncompressedSize="36209590"/>
+  <UpdateFile CompressedSize="10278313" OS="Any" UncompressedSize="36241846"/>
   <DownloadableArchives>sqldrivers.7z,tls.7z,content.7z</DownloadableArchives>
-  <SHA1>cb1359d820c8f25a7912cac3f362047baa1fbe08</SHA1>
+  <SHA1>cbe897c9abc9daa8d774839722169e01587c98a8</SHA1>
  </PackageUpdate>
- <SHA1>8d16030cfc1c3fa29ea9b2b8709bdacb74c1b577</SHA1>
- <MetadataName>2026-12-27-0829_meta.7z</MetadataName>
+ <SHA1>48ad363ba83fcc41fbac4d7e39becfc84cdaae22</SHA1>
+ <MetadataName>2026-12-28-2047_meta.7z</MetadataName>
 </Updates>
